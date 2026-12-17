@@ -1,0 +1,6 @@
+{
+  "name": "LvarCrm",
+  "description": "Aplikasi ERP CRM berbasis PWA dengan analitik pipeline mendalam, asisten AI CRM, dan ekspor laporan Excel/PDF berkop surat kustom.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
